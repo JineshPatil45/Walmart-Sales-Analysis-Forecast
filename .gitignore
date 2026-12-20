@@ -1,0 +1,38 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.matplotlib/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Power BI build environment, caches and recovery files
+/.powerbi-build/
+/Walmart Sales & Forecast.pbix
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+*.pbix.tmp
+*.pbix.bak
+~$*
+
+# Earlier analyses and the course handout stay local
+/walmart_project.py
+/walmart_sales_project.py
+/Walmart_Sales_Capstone_Colab.py
+/Capstone-Project-DS-With-R-3-2-1-1.pdf
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+desktop.ini
